@@ -1,0 +1,5 @@
+<property name="driver" value="com.mysql.cj.jdbc.Driver"/>
+<property name="url" value="jdbc:mysql://localhost:3306/eesy?serverTimezone=GMT%2B8"/>  //?之后的为新添加的，错误原因是没有设置时区
+<property name="username" value="root"/>
+<property name="password" value="971003"/>
+
